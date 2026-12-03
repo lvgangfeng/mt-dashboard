@@ -4867,3 +4867,11 @@ MD   → /tmp/mt_pages_out.md
 [2026-12-03 13:30:04] === mt_pages_publish 启动 ===
 HTML → /tmp/mt_pages_out.html
 MD   → /tmp/mt_pages_out.md
+fatal: unable to access 'https://github.com/lvgangfeng/mt-dashboard.git/': Empty reply from server
+[2026-12-03 13:32:09] push 第1次失败，切 HTTP/1.1 后重试
+fatal: unable to access 'https://github.com/lvgangfeng/mt-dashboard.git/': Recv failure: Operation timed out
+[2026-12-03 13:33:40] push 第2次失败，切 HTTP/1.1 后重试
+[2026-12-03 13:34:57] ✅ 已推送 2026-12-03 13:30 并校验 remote==local(b49f709a958db52d9e4e673798b54d1528f182de) → Pages 将刷新
+[2026-12-03 14:30:00] === mt_pages_publish 启动 ===
+HTML → /tmp/mt_pages_out.html
+MD   → /tmp/mt_pages_out.md
