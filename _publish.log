@@ -5037,3 +5037,7 @@ MD   → /tmp/mt_pages_out.md
 [2026-12-09 13:30:00] === mt_pages_publish 启动 ===
 HTML → /tmp/mt_pages_out.html
 MD   → /tmp/mt_pages_out.md
+[2026-12-09 13:30:40] ✅ 已推送 2026-12-09 13:30 并校验 remote==local(7c88efd3c48e4bfb36876a227a9691790b38f0d8) → Pages 将刷新
+[2026-12-09 14:30:00] === mt_pages_publish 启动 ===
+HTML → /tmp/mt_pages_out.html
+MD   → /tmp/mt_pages_out.md
