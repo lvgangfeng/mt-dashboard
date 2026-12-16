@@ -5251,3 +5251,7 @@ fatal: unable to access 'https://github.com/lvgangfeng/mt-dashboard.git/': Faile
 [2026-12-16 11:40:00] === mt_pages_publish 启动 ===
 HTML → /tmp/mt_pages_out.html
 MD   → /tmp/mt_pages_out.md
+[2026-12-16 11:40:41] ✅ 已推送 2026-12-16 11:40 并校验 remote==local(c3d72cb59c12e3ab46ac259daa0e5ae5161909ea) → Pages 将刷新
+[2026-12-16 13:30:00] === mt_pages_publish 启动 ===
+HTML → /tmp/mt_pages_out.html
+MD   → /tmp/mt_pages_out.md
