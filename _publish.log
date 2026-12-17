@@ -5277,3 +5277,8 @@ MD   → /tmp/mt_pages_out.md
 [2026-12-17 10:00:04] === mt_pages_publish 启动 ===
 HTML → /tmp/mt_pages_out.html
 MD   → /tmp/mt_pages_out.md
+fatal: unable to access 'https://github.com/lvgangfeng/mt-dashboard.git/': Recv failure: Operation timed out
+[2026-12-17 10:01:44] ⚠️ 推送后校验不一致！local=ca17d6df58d2b673991a08407c183bcee07d9e67 remote=空——线上可能未更新，需人工核查
+[2026-12-17 10:30:03] === mt_pages_publish 启动 ===
+HTML → /tmp/mt_pages_out.html
+MD   → /tmp/mt_pages_out.md
