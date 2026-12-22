@@ -5441,3 +5441,7 @@ fatal: unable to access 'https://github.com/lvgangfeng/mt-dashboard.git/': Empty
 [2026-12-22 13:30:04] === mt_pages_publish 启动 ===
 HTML → /tmp/mt_pages_out.html
 MD   → /tmp/mt_pages_out.md
+[2026-12-22 13:30:44] ✅ 已推送 2026-12-22 13:30 并校验 remote==local(96dffef9a8d801cfeafd885ca093727e814ee4af) → Pages 将刷新
+[2026-12-22 14:30:00] === mt_pages_publish 启动 ===
+HTML → /tmp/mt_pages_out.html
+MD   → /tmp/mt_pages_out.md
