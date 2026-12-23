@@ -5480,3 +5480,7 @@ fatal: unable to access 'https://github.com/lvgangfeng/mt-dashboard.git/': Recv 
 [2026-12-23 10:30:00] === mt_pages_publish 启动 ===
 HTML → /tmp/mt_pages_out.html
 MD   → /tmp/mt_pages_out.md
+[2026-12-23 10:30:42] ✅ 已推送 2026-12-23 10:30 并校验 remote==local(b8e4e2f3dcbdf9eb638adfb980a5b010bdd790a5) → Pages 将刷新
+[2026-12-23 11:40:00] === mt_pages_publish 启动 ===
+HTML → /tmp/mt_pages_out.html
+MD   → /tmp/mt_pages_out.md
