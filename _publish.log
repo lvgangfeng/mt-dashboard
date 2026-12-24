@@ -5512,3 +5512,8 @@ MD   → /tmp/mt_pages_out.md
 [2026-12-24 10:00:01] === mt_pages_publish 启动 ===
 HTML → /tmp/mt_pages_out.html
 MD   → /tmp/mt_pages_out.md
+fatal: unable to access 'https://github.com/lvgangfeng/mt-dashboard.git/': Empty reply from server
+[2026-12-24 10:02:10] ⚠️ 推送后校验不一致！local=319ef8937044a3b688bd5eda3bcd85b4d41afff9 remote=空——线上可能未更新，需人工核查
+[2026-12-24 10:30:00] === mt_pages_publish 启动 ===
+HTML → /tmp/mt_pages_out.html
+MD   → /tmp/mt_pages_out.md
