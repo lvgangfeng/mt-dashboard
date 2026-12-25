@@ -5585,3 +5585,8 @@ fatal: unable to access 'https://github.com/lvgangfeng/mt-dashboard.git/': Recv 
 [2026-12-25 13:30:02] === mt_pages_publish 启动 ===
 HTML → /tmp/mt_pages_out.html
 MD   → /tmp/mt_pages_out.md
+fatal: unable to access 'https://github.com/lvgangfeng/mt-dashboard.git/': Failed to connect to github.com port 443 after 75004 ms: Couldn't connect to server
+[2026-12-25 13:32:31] ⚠️ 推送后校验不一致！local=85ca9b5418839e1b989909e39619d312eb247b0e remote=空——线上可能未更新，需人工核查
+[2026-12-25 14:30:04] === mt_pages_publish 启动 ===
+HTML → /tmp/mt_pages_out.html
+MD   → /tmp/mt_pages_out.md
