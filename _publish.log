@@ -5674,3 +5674,10 @@ fatal: unable to access 'https://github.com/lvgangfeng/mt-dashboard.git/': Faile
 [2026-12-29 09:40:05] === mt_pages_publish 启动 ===
 HTML → /tmp/mt_pages_out.html
 MD   → /tmp/mt_pages_out.md
+fatal: unable to access 'https://github.com/lvgangfeng/mt-dashboard.git/': Failed to connect to github.com port 443 after 75000 ms: Couldn't connect to server
+[2026-12-29 09:42:17] push 第1次失败，切 HTTP/1.1 后重试
+fatal: unable to access 'https://github.com/lvgangfeng/mt-dashboard.git/': Recv failure: Operation timed out
+[2026-12-29 09:43:52] ⚠️ 推送后校验不一致！local=adb4e8bec25aaec6c438fb59960ade42b9ecc5a4 remote=空——线上可能未更新，需人工核查
+[2026-12-29 10:00:02] === mt_pages_publish 启动 ===
+HTML → /tmp/mt_pages_out.html
+MD   → /tmp/mt_pages_out.md
